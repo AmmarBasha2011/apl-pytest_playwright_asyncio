@@ -1,0 +1,20 @@
+{
+  "name": "pytest_playwright_asyncio",
+  "package": "pytest-playwright-asyncio",
+  "version": "1.0.0",
+  "title": "مكتبة pytest_playwright_asyncio للغة APL",
+  "description": "مكتبة pytest_playwright_asyncio للغة APL. كلمات عربية للغة APL تلف حزمة pytest_playwright_asyncio.",
+  "entry": "pytest_playwright_asyncio_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytest-playwright-asyncio"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytest_playwright_asyncio"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_playwright_asyncio"
+}
